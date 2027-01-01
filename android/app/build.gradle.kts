@@ -13,6 +13,6 @@ android {
     buildTypes { release { isMinifyEnabled = false } }
 }
 dependencies {
-    implementation("com.google.zxing:core:3.5.4")
+    implementation("com.google.zxing:core:3.6.0")
     testImplementation("junit:junit:4.13.2")
 }
